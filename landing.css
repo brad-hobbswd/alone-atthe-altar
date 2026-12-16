@@ -2135,7 +2135,7 @@ SMALL MOBILE
 
 }
 
-/* Full-width banner: show the complete original artwork without cropping or zoom */
-.banner{width:100%;height:auto;background:var(--navy-deep);display:block;overflow:hidden}
-.banner img{display:block;width:100%;height:auto;max-height:none;min-height:0;object-fit:initial;object-position:center}
-@media(max-width:800px){.banner{height:auto}.banner img{width:100%;height:auto;max-height:none;min-height:0;object-fit:initial}}
+/* Centered banner: retain the full original artwork with breathing room on both sides */
+.banner{width:100%;height:auto;background:var(--navy-deep);display:flex;justify-content:center;align-items:center;overflow:hidden}
+.banner img{display:block;width:88%;max-width:1320px;height:auto;max-height:none;min-height:0;object-fit:initial;object-position:center}
+@media(max-width:800px){.banner img{width:100%;max-width:none;height:auto;max-height:none;min-height:0;object-fit:initial}}
