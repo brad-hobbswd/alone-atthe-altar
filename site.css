@@ -249,3 +249,23 @@ SHARED SITE NAVIGATION
 .site-footer .legal-links a:hover,.site-footer .legal-links a:focus-visible{color:#c69a52}
 @media(max-width:900px){.site-footer .footer-main{width:min(100% - 40px,700px);padding:72px 0 82px}.site-footer .footer-navigation{gap:22px 28px;margin-top:58px}.site-footer .footer-scripture{margin-top:62px}.site-footer .footer-bottom-inner{width:min(100% - 40px,700px);min-height:110px}}
 @media(max-width:600px){.site-footer .footer-main{padding:62px 0 72px}.site-footer .footer-title{flex-wrap:wrap;gap:7px}.site-footer .footer-brand p{max-width:310px;font-size:.68rem;letter-spacing:.13em}.site-footer .footer-navigation{gap:20px 24px;margin-top:48px}.site-footer .footer-navigation a{font-size:.92rem}.site-footer .footer-scripture{margin-top:54px}.site-footer .footer-bottom-inner{min-height:auto;padding:24px 0;flex-direction:column;justify-content:center;text-align:center}.site-footer .legal-links{gap:22px}}
+
+
+/* Compact, balanced footer layout */
+.site-footer{background:#061624;color:#fff}
+.site-footer .footer-main{width:min(100% - 56px,1180px);margin:0 auto;padding:38px 0 28px;display:grid;grid-template-columns:1.1fr .9fr 1.2fr;align-items:start;gap:38px;text-align:left}
+.site-footer .footer-brand{align-items:flex-start}
+.site-footer .footer-title{font-size:clamp(2rem,3vw,2.8rem);justify-content:flex-start;gap:7px}
+.site-footer .footer-title small{font-size:1rem}
+.site-footer .footer-brand p{max-width:320px;margin:12px 0 0;font-size:.72rem;letter-spacing:.12em;line-height:1.5}
+.site-footer .footer-navigation{margin:0;display:flex;flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:11px}
+.site-footer .footer-navigation a{font-size:.9rem;line-height:1.35}
+.site-footer .footer-scripture{margin:0;text-align:left}
+.site-footer .footer-scripture p{font-size:1.2rem;line-height:1.35}
+.site-footer .footer-scripture span{margin-top:9px;font-size:.78rem}
+.site-footer .footer-bottom-inner{width:min(100% - 56px,1180px);min-height:60px}
+.site-footer .footer-bottom p{font-size:.78rem}
+.site-footer .legal-links{gap:20px}
+.site-footer .legal-links a{font-size:.78rem}
+@media(max-width:760px){.site-footer .footer-main{width:min(100% - 40px,620px);grid-template-columns:1fr 1fr;gap:26px;padding:32px 0 25px}.site-footer .footer-brand{grid-column:1/-1}.site-footer .footer-navigation{margin:0}.site-footer .footer-scripture{margin:0}.site-footer .footer-bottom-inner{width:min(100% - 40px,620px);min-height:58px}}
+@media(max-width:520px){.site-footer .footer-main{grid-template-columns:1fr;gap:22px}.site-footer .footer-brand{grid-column:auto}.site-footer .footer-bottom-inner{padding:18px 0;flex-direction:column;gap:12px}.site-footer .legal-links{gap:16px}}
