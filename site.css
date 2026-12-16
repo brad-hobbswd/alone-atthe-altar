@@ -275,3 +275,11 @@ SHARED SITE NAVIGATION
 .site-footer .footer-support-copy{margin:0 0 16px;color:rgba(255,255,255,.76);font-family:"DM Sans",Arial,sans-serif;font-size:.86rem;line-height:1.55}
 .site-footer .footer-scripture .footer-verse{font-size:1.05rem;font-style:italic;line-height:1.3}
 .site-footer .footer-scripture span{margin-top:6px}
+
+
+/* Support My Writing donation links, consistent with the other book sites */
+.site-footer .donation-buttons{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:10px;margin:14px 0 15px}
+.site-footer .donate-btn{display:inline-flex;align-items:center;justify-content:center;min-width:112px;padding:9px 18px;border:1px solid rgba(198,154,82,.75);border-radius:24px;background:#a97932;color:#fff;font-family:"DM Sans",Arial,sans-serif;font-size:.78rem;font-weight:700;line-height:1.35;text-decoration:none;transition:background .2s ease,transform .2s ease}
+.site-footer .donate-btn:hover,.site-footer .donate-btn:focus-visible{background:#c69a52;color:#081421;transform:translateY(-2px)}
+@media(max-width:760px){.site-footer .donation-buttons{justify-content:flex-start}}
+@media(max-width:520px){.site-footer .donation-buttons{justify-content:flex-start}.site-footer .donate-btn{min-width:108px}}
