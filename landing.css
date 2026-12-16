@@ -2134,3 +2134,8 @@ SMALL MOBILE
     }
 
 }
+
+/* Desktop banner sizing: preserve the complete original artwork */
+.banner{width:100%;background:var(--navy-deep);display:flex;justify-content:center;align-items:center;overflow:hidden}
+.banner img{display:block;width:100%;height:auto;max-height:clamp(300px,36vw,520px);object-fit:contain;object-position:center}
+@media(max-width:700px){.banner img{max-height:none;width:100%;height:auto;object-fit:contain}}
